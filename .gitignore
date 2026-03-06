@@ -1,0 +1,8 @@
+transcripts/
+update_report_*.md
+.ternorei/
+prd-loop/prd.json
+prd-loop/progress.txt
+prd-loop/archive/
+prd-loop/.last-branch
+.DS_Store
